@@ -4,3 +4,8 @@ resources:
   - service.yaml
   - deployment.yaml
 namespace: default
+
+images:
+  - name: frontend
+    newName: 033196655136.dkr.ecr.us-east-1.amazonaws.com/frontend
+    newTag: latest
